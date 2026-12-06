@@ -1,0 +1,29 @@
+POST http://127.0.0.1:3000/api/discos
+Content-Type: application/json
+
+{
+    "name": "Tchancarna",
+    "description": "Algum outro disco saiu essa semana",
+    "price": 1994,
+    "image": "https://pt.wikipedia.org/wiki/Disco_de_vinil#/media/Ficheiro:Vinilos_distintos_tama%C3%B1os.jpg"
+}
+
+###
+GET http://127.0.0.1:3000/api/discos
+
+###
+GET http://127.0.0.1:3000/api/discos/690ba0d9e17107c2aa04644c
+
+###
+DELETE  http://127.0.0.1:3000/api/discos/690b9ff1e17107c2aa046448
+
+###
+PUT http://127.0.0.1:3000/api/discos/69076d259b71163697009ca8
+Content-Type: application/json
+
+{
+    "name": "Ultimo dado",
+    "description": "Algum outro disco saiu essa semana",
+    "price": 1228,
+    "image": "https://pt.wikipedia.org/wiki/Disco_de_vinil#/media/Ficheiro:Vinilos_distintos_tama%C3%B1os.jpg"
+}
