@@ -1,5 +1,4 @@
-require("dotenv").config(); // Lê o ficheiro .env e disponibiliza os valores em process.env.
-// Tem de ser a primeira linha, para o resto do código já ter acesso a eles.
+require("dotenv").config();
 
 const express = require("express"); // Importa o Express, que cria o servidor web.
 
@@ -10,10 +9,8 @@ const app = express(); // Cria a aplicação (o servidor). A variável "app" rep
 app.use(cors()); // Ativa o CORS em todas as rotas.
 
 app.use(express.json());
-// Permite ao servidor entender o corpo (body) dos pedidos quando vem em JSON.
-// Sem isto, req.body seria "undefined".
 
-// DB connection
+
 const conn = require("./db/config");
 // Importa a função de ligação à base de dados que criámos antes.
 
