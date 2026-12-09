@@ -2,16 +2,8 @@ const mongoose = require("mongoose");
 // Importa a biblioteca mongoose, que permite falar com o MongoDB.
 
 async function main() {
-// Cria uma função assíncrona ("async"), porque ligar à base de dados demora
-// e o programa precisa de esperar pela resposta.
-
     try {
-    // "try" tenta executar o código. Se algo falhar, salta para o "catch".
-
-        await mongoose.connect("mongodb+srv://tchangby_db_user:GqQyOuX23yPWyiUy@cluster0.8ku3ivw.mongodb.net/");
-        // Liga ao MongoDB. "await" espera que a ligação termine.
-        // "process.env.MONGO_URI" lê o valor MONGO_URI do ficheiro .env.
-
+        await mongoose.connect(process.env.MONGO_URI);
         console.log("MongoDB conectado!");
         // Mostra no terminal que a ligação funcionou.
 

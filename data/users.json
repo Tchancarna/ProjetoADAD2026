@@ -1,0 +1,2152 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Ferreira",
+    "email": "ana.ferreira51@exemplo.pt",
+    "idade": 51,
+    "cidade": "Porto",
+    "distrito": "Porto",
+    "pais": "Portugal",
+    "data_registo": "2025-09-17",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 8,
+        "nota": 1,
+        "comentario": "Muito dececionante.",
+        "data": "2025-09-17"
+      },
+      {
+        "item_id": 13,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-02-14"
+      },
+      {
+        "item_id": 3,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-05-15"
+      },
+      {
+        "item_id": 1,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-06-15"
+      },
+      {
+        "item_id": 9,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2026-07-24"
+      },
+      {
+        "item_id": 1,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-10-11"
+      },
+      {
+        "item_id": 29,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-10-18"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "João Silva",
+    "email": "joao.silva16@exemplo.pt",
+    "idade": 58,
+    "cidade": "Setúbal",
+    "distrito": "Setúbal",
+    "pais": "Portugal",
+    "data_registo": "2026-09-17",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 23,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-09-17"
+      },
+      {
+        "item_id": 25,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2026-10-17"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Maria Santos",
+    "email": "maria.santos38@exemplo.pt",
+    "idade": 38,
+    "cidade": "Funchal",
+    "distrito": "Madeira",
+    "pais": "Portugal",
+    "data_registo": "2026-09-18",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 14,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2026-09-18"
+      },
+      {
+        "item_id": 26,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-09-18"
+      },
+      {
+        "item_id": 15,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-09-18"
+      },
+      {
+        "item_id": 13,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-09-26"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Pedro Costa",
+    "email": "pedro.costa50@exemplo.pt",
+    "idade": 27,
+    "cidade": "Guimarães",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2023-08-23",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 5,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2023-08-23"
+      },
+      {
+        "item_id": 30,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2024-04-04"
+      },
+      {
+        "item_id": 9,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-07-27"
+      },
+      {
+        "item_id": 14,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-10-10"
+      },
+      {
+        "item_id": 8,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2024-10-23"
+      },
+      {
+        "item_id": 21,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2026-06-04"
+      },
+      {
+        "item_id": 5,
+        "nota": 1,
+        "comentario": "Muito dececionante.",
+        "data": "2026-10-24"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Inês Rodrigues",
+    "email": "ines.rodrigues58@exemplo.pt",
+    "idade": 59,
+    "cidade": "Coimbra",
+    "distrito": "Coimbra",
+    "pais": "Portugal",
+    "data_registo": "2026-01-04",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 2,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-01-04"
+      },
+      {
+        "item_id": 22,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-02-16"
+      },
+      {
+        "item_id": 5,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-07-20"
+      },
+      {
+        "item_id": 20,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2026-09-13"
+      },
+      {
+        "item_id": 21,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2026-10-18"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Tiago Martins",
+    "email": "tiago.martins46@exemplo.pt",
+    "idade": 53,
+    "cidade": "Ponta Delgada",
+    "distrito": "Açores",
+    "pais": "Portugal",
+    "data_registo": "2023-03-21",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 28,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2023-03-21"
+      },
+      {
+        "item_id": 18,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-01-12"
+      },
+      {
+        "item_id": 26,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-03-22"
+      },
+      {
+        "item_id": 9,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-02-13"
+      },
+      {
+        "item_id": 15,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2026-08-04"
+      },
+      {
+        "item_id": 12,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-08-25"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Beatriz Pereira",
+    "email": "beatriz.pereira78@exemplo.pt",
+    "idade": 58,
+    "cidade": "Guimarães",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2024-02-20",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 1,
+        "nota": 2,
+        "comentario": "Abaixo do esperado.",
+        "data": "2024-02-20"
+      },
+      {
+        "item_id": 22,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-05-04"
+      },
+      {
+        "item_id": 9,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2024-07-28"
+      },
+      {
+        "item_id": 22,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2025-06-25"
+      },
+      {
+        "item_id": 4,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2025-12-26"
+      },
+      {
+        "item_id": 17,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2026-02-10"
+      },
+      {
+        "item_id": 18,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2026-04-19"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Rui Oliveira",
+    "email": "rui.oliveira39@exemplo.pt",
+    "idade": 19,
+    "cidade": "Évora",
+    "distrito": "Évora",
+    "pais": "Portugal",
+    "data_registo": "2023-07-11",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 2,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2023-07-20"
+      },
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2023-09-11"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2023-11-12"
+      },
+      {
+        "item_id": 10,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2025-01-24"
+      },
+      {
+        "item_id": 2,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2025-10-21"
+      },
+      {
+        "item_id": 10,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-12-25"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Sofia Almeida",
+    "email": "sofia.almeida81@exemplo.pt",
+    "idade": 33,
+    "cidade": "Braga",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2025-07-13",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-07-13"
+      },
+      {
+        "item_id": 27,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2025-11-28"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-01-22"
+      },
+      {
+        "item_id": 22,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-03-08"
+      },
+      {
+        "item_id": 9,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-05-11"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Diogo Carvalho",
+    "email": "diogo.carvalho92@exemplo.pt",
+    "idade": 65,
+    "cidade": "Coimbra",
+    "distrito": "Coimbra",
+    "pais": "Portugal",
+    "data_registo": "2024-12-28",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 7,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2025-03-16"
+      },
+      {
+        "item_id": 26,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2025-06-28"
+      },
+      {
+        "item_id": 12,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2025-09-26"
+      },
+      {
+        "item_id": 3,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2026-10-09"
+      },
+      {
+        "item_id": 27,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2026-10-14"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Catarina Sousa",
+    "email": "catarina.sousa17@exemplo.pt",
+    "idade": 24,
+    "cidade": "Castelo Branco",
+    "distrito": "Castelo Branco",
+    "pais": "Portugal",
+    "data_registo": "2023-09-07",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 11,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2024-01-04"
+      },
+      {
+        "item_id": 9,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2024-03-10"
+      },
+      {
+        "item_id": 3,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2024-09-05"
+      },
+      {
+        "item_id": 17,
+        "nota": 2,
+        "comentario": "Algumas falhas importantes.",
+        "data": "2024-12-13"
+      },
+      {
+        "item_id": 14,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2024-12-17"
+      },
+      {
+        "item_id": 10,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-04-24"
+      },
+      {
+        "item_id": 19,
+        "nota": 1,
+        "comentario": "Fraco em todos os aspetos.",
+        "data": "2026-07-18"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Miguel Gomes",
+    "email": "miguel.gomes26@exemplo.pt",
+    "idade": 47,
+    "cidade": "Leiria",
+    "distrito": "Leiria",
+    "pais": "Portugal",
+    "data_registo": "2023-12-03",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 20,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2023-12-16"
+      },
+      {
+        "item_id": 3,
+        "nota": 2,
+        "comentario": "Algumas falhas importantes.",
+        "data": "2023-12-25"
+      },
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2024-06-14"
+      },
+      {
+        "item_id": 18,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2025-11-27"
+      },
+      {
+        "item_id": 30,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-07-11"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Mariana Lopes",
+    "email": "mariana.lopes2@exemplo.pt",
+    "idade": 35,
+    "cidade": "Ponta Delgada",
+    "distrito": "Açores",
+    "pais": "Portugal",
+    "data_registo": "2025-06-14",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 11,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2025-06-14"
+      },
+      {
+        "item_id": 7,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2025-07-09"
+      },
+      {
+        "item_id": 12,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2025-07-24"
+      },
+      {
+        "item_id": 11,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2026-05-05"
+      },
+      {
+        "item_id": 13,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2026-10-14"
+      },
+      {
+        "item_id": 22,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-10-28"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "André Ribeiro",
+    "email": "andre.ribeiro61@exemplo.pt",
+    "idade": 60,
+    "cidade": "Faro",
+    "distrito": "Faro",
+    "pais": "Portugal",
+    "data_registo": "2024-06-19",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 8,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-10-22"
+      },
+      {
+        "item_id": 25,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2024-11-28"
+      },
+      {
+        "item_id": 1,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2025-01-06"
+      },
+      {
+        "item_id": 27,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2025-08-11"
+      },
+      {
+        "item_id": 1,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2025-09-09"
+      },
+      {
+        "item_id": 18,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-01-04"
+      },
+      {
+        "item_id": 3,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-09-22"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Joana Marques",
+    "email": "joana.marques47@exemplo.pt",
+    "idade": 29,
+    "cidade": "Aveiro",
+    "distrito": "Aveiro",
+    "pais": "Portugal",
+    "data_registo": "2025-06-20",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 16,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-01-21"
+      },
+      {
+        "item_id": 12,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2026-05-07"
+      },
+      {
+        "item_id": 1,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-05-27"
+      },
+      {
+        "item_id": 17,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-06-22"
+      },
+      {
+        "item_id": 28,
+        "nota": 2,
+        "comentario": "Abaixo do esperado.",
+        "data": "2026-08-20"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Ricardo Fernandes",
+    "email": "ricardo.fernandes23@exemplo.pt",
+    "idade": 26,
+    "cidade": "Viseu",
+    "distrito": "Viseu",
+    "pais": "Portugal",
+    "data_registo": "2024-05-28",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 26,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2024-05-28"
+      },
+      {
+        "item_id": 28,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2024-10-07"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2024-12-05"
+      },
+      {
+        "item_id": 25,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2025-03-18"
+      },
+      {
+        "item_id": 8,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2026-09-05"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-10-18"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Carolina Teixeira",
+    "email": "carolina.teixeira92@exemplo.pt",
+    "idade": 50,
+    "cidade": "Viseu",
+    "distrito": "Viseu",
+    "pais": "Portugal",
+    "data_registo": "2025-03-15",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 30,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2025-05-08"
+      },
+      {
+        "item_id": 23,
+        "nota": 2,
+        "comentario": "Algumas falhas importantes.",
+        "data": "2025-11-05"
+      },
+      {
+        "item_id": 3,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-03-11"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Bruno Moreira",
+    "email": "bruno.moreira83@exemplo.pt",
+    "idade": 45,
+    "cidade": "Lisboa",
+    "distrito": "Lisboa",
+    "pais": "Portugal",
+    "data_registo": "2023-02-12",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 12,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-02-06"
+      },
+      {
+        "item_id": 22,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-04-08"
+      },
+      {
+        "item_id": 11,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2024-09-07"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2024-12-07"
+      },
+      {
+        "item_id": 23,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2025-11-24"
+      },
+      {
+        "item_id": 12,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-10-14"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Leonor Pinto",
+    "email": "leonor.pinto4@exemplo.pt",
+    "idade": 24,
+    "cidade": "Setúbal",
+    "distrito": "Setúbal",
+    "pais": "Portugal",
+    "data_registo": "2023-09-05",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 27,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2023-09-10"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2023-09-11"
+      },
+      {
+        "item_id": 11,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2023-09-15"
+      },
+      {
+        "item_id": 27,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2024-02-26"
+      },
+      {
+        "item_id": 10,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-01-16"
+      },
+      {
+        "item_id": 8,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2026-07-20"
+      },
+      {
+        "item_id": 19,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2026-10-04"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Gonçalo Correia",
+    "email": "goncalo.correia68@exemplo.pt",
+    "idade": 25,
+    "cidade": "Braga",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2025-01-02",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 20,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2025-02-19"
+      },
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2025-06-20"
+      },
+      {
+        "item_id": 10,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2025-06-23"
+      },
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2025-12-28"
+      },
+      {
+        "item_id": 16,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-04-13"
+      },
+      {
+        "item_id": 15,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2026-04-28"
+      },
+      {
+        "item_id": 13,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-07-02"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Marta Cardoso",
+    "email": "marta.cardoso7@exemplo.pt",
+    "idade": 36,
+    "cidade": "Guimarães",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2024-10-03",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 9,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2024-10-06"
+      },
+      {
+        "item_id": 1,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2024-10-25"
+      },
+      {
+        "item_id": 15,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-10-26"
+      },
+      {
+        "item_id": 30,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2024-11-21"
+      },
+      {
+        "item_id": 22,
+        "nota": 1,
+        "comentario": "Fraco em todos os aspetos.",
+        "data": "2026-08-27"
+      },
+      {
+        "item_id": 23,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-09-04"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Hugo Nunes",
+    "email": "hugo.nunes70@exemplo.pt",
+    "idade": 40,
+    "cidade": "Funchal",
+    "distrito": "Madeira",
+    "pais": "Portugal",
+    "data_registo": "2023-05-07",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2024-08-27"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-05-03"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Rita Monteiro",
+    "email": "rita.monteiro52@exemplo.pt",
+    "idade": 35,
+    "cidade": "Setúbal",
+    "distrito": "Setúbal",
+    "pais": "Portugal",
+    "data_registo": "2026-02-08",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 14,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-08-22"
+      },
+      {
+        "item_id": 8,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2026-09-25"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Fábio Barbosa",
+    "email": "fabio.barbosa71@exemplo.pt",
+    "idade": 25,
+    "cidade": "Funchal",
+    "distrito": "Madeira",
+    "pais": "Portugal",
+    "data_registo": "2024-08-03",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 3,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-10-28"
+      },
+      {
+        "item_id": 28,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-06-06"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Daniela Araújo",
+    "email": "daniela.araujo19@exemplo.pt",
+    "idade": 44,
+    "cidade": "Viana do Castelo",
+    "distrito": "Viana do Castelo",
+    "pais": "Portugal",
+    "data_registo": "2026-02-23",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 10,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-02-23"
+      },
+      {
+        "item_id": 22,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-02-24"
+      },
+      {
+        "item_id": 19,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2026-03-20"
+      },
+      {
+        "item_id": 8,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2026-05-20"
+      },
+      {
+        "item_id": 4,
+        "nota": 2,
+        "comentario": "Algumas falhas importantes.",
+        "data": "2026-10-17"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Nuno Batista",
+    "email": "nuno.batista61@exemplo.pt",
+    "idade": 36,
+    "cidade": "Lisboa",
+    "distrito": "Lisboa",
+    "pais": "Portugal",
+    "data_registo": "2026-09-10",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 27,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-09-10"
+      },
+      {
+        "item_id": 24,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-09-15"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-10-04"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Patrícia Mendes",
+    "email": "patricia.mendes86@exemplo.pt",
+    "idade": 55,
+    "cidade": "Viana do Castelo",
+    "distrito": "Viana do Castelo",
+    "pais": "Portugal",
+    "data_registo": "2024-02-20",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 28,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2024-03-17"
+      },
+      {
+        "item_id": 24,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-05-06"
+      },
+      {
+        "item_id": 28,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-03-26"
+      },
+      {
+        "item_id": 13,
+        "nota": 2,
+        "comentario": "Algumas falhas importantes.",
+        "data": "2025-11-18"
+      },
+      {
+        "item_id": 7,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-05-23"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-09-13"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Vasco Cunha",
+    "email": "vasco.cunha48@exemplo.pt",
+    "idade": 19,
+    "cidade": "Setúbal",
+    "distrito": "Setúbal",
+    "pais": "Portugal",
+    "data_registo": "2026-09-02",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 28,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-09-08"
+      },
+      {
+        "item_id": 24,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2026-09-10"
+      },
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-09-14"
+      },
+      {
+        "item_id": 16,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-09-14"
+      },
+      {
+        "item_id": 20,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-09-18"
+      },
+      {
+        "item_id": 23,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-10-27"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Filipa Castro",
+    "email": "filipa.castro59@exemplo.pt",
+    "idade": 58,
+    "cidade": "Porto",
+    "distrito": "Porto",
+    "pais": "Portugal",
+    "data_registo": "2023-04-13",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 29,
+        "nota": 1,
+        "comentario": "Muito dececionante.",
+        "data": "2023-06-22"
+      },
+      {
+        "item_id": 20,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2023-07-08"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Luís Machado",
+    "email": "luis.machado78@exemplo.pt",
+    "idade": 56,
+    "cidade": "Funchal",
+    "distrito": "Madeira",
+    "pais": "Portugal",
+    "data_registo": "2023-04-28",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 11,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2023-04-28"
+      },
+      {
+        "item_id": 6,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2023-05-23"
+      },
+      {
+        "item_id": 15,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2023-09-26"
+      },
+      {
+        "item_id": 4,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2024-01-28"
+      },
+      {
+        "item_id": 2,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-12-04"
+      },
+      {
+        "item_id": 3,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2026-07-03"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Susana Rocha",
+    "email": "susana.rocha53@exemplo.pt",
+    "idade": 65,
+    "cidade": "Faro",
+    "distrito": "Faro",
+    "pais": "Portugal",
+    "data_registo": "2026-02-23",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 14,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-04-24"
+      },
+      {
+        "item_id": 14,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2026-09-15"
+      },
+      {
+        "item_id": 30,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2026-10-03"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Henrique Freitas",
+    "email": "henrique.freitas78@exemplo.pt",
+    "idade": 19,
+    "cidade": "Faro",
+    "distrito": "Faro",
+    "pais": "Portugal",
+    "data_registo": "2024-12-25",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 28,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2024-12-25"
+      },
+      {
+        "item_id": 26,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-07-15"
+      },
+      {
+        "item_id": 12,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2025-07-24"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-10-13"
+      },
+      {
+        "item_id": 28,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2025-11-15"
+      },
+      {
+        "item_id": 24,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2026-02-22"
+      },
+      {
+        "item_id": 6,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-05-09"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Teresa Andrade",
+    "email": "teresa.andrade76@exemplo.pt",
+    "idade": 65,
+    "cidade": "Faro",
+    "distrito": "Faro",
+    "pais": "Portugal",
+    "data_registo": "2023-02-25",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 8,
+        "nota": 2,
+        "comentario": "Abaixo do esperado.",
+        "data": "2023-02-26"
+      },
+      {
+        "item_id": 22,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2023-05-05"
+      },
+      {
+        "item_id": 3,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2023-12-12"
+      },
+      {
+        "item_id": 9,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2025-01-07"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Simão Duarte",
+    "email": "simao.duarte4@exemplo.pt",
+    "idade": 24,
+    "cidade": "Lisboa",
+    "distrito": "Lisboa",
+    "pais": "Portugal",
+    "data_registo": "2024-08-27",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 25,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2024-08-27"
+      },
+      {
+        "item_id": 17,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2024-08-27"
+      },
+      {
+        "item_id": 30,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2025-03-09"
+      },
+      {
+        "item_id": 25,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2025-07-12"
+      },
+      {
+        "item_id": 6,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-01-03"
+      },
+      {
+        "item_id": 27,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-10-05"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "nome": "Alice Moura",
+    "email": "alice.moura70@exemplo.pt",
+    "idade": 22,
+    "cidade": "Setúbal",
+    "distrito": "Setúbal",
+    "pais": "Portugal",
+    "data_registo": "2023-06-13",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 12,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2023-06-18"
+      },
+      {
+        "item_id": 11,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2025-09-18"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "nome": "Francisco Reis",
+    "email": "francisco.reis93@exemplo.pt",
+    "idade": 35,
+    "cidade": "Leiria",
+    "distrito": "Leiria",
+    "pais": "Portugal",
+    "data_registo": "2025-03-06",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 7,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2025-06-16"
+      },
+      {
+        "item_id": 18,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2025-07-09"
+      },
+      {
+        "item_id": 20,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2025-09-12"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Helena Tavares",
+    "email": "helena.tavares41@exemplo.pt",
+    "idade": 30,
+    "cidade": "Castelo Branco",
+    "distrito": "Castelo Branco",
+    "pais": "Portugal",
+    "data_registo": "2023-05-05",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 13,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2023-05-10"
+      },
+      {
+        "item_id": 5,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2023-05-10"
+      },
+      {
+        "item_id": 22,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2023-08-11"
+      },
+      {
+        "item_id": 29,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2024-09-01"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Rodrigo Pires",
+    "email": "rodrigo.pires61@exemplo.pt",
+    "idade": 27,
+    "cidade": "Viana do Castelo",
+    "distrito": "Viana do Castelo",
+    "pais": "Portugal",
+    "data_registo": "2025-02-09",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 14,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-11-20"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-04-18"
+      },
+      {
+        "item_id": 27,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-09-24"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-09-28"
+      },
+      {
+        "item_id": 12,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-10-16"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Cláudia Coelho",
+    "email": "claudia.coelho95@exemplo.pt",
+    "idade": 35,
+    "cidade": "Leiria",
+    "distrito": "Leiria",
+    "pais": "Portugal",
+    "data_registo": "2026-02-23",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 7,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-02-23"
+      },
+      {
+        "item_id": 6,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-04-23"
+      },
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-05-25"
+      },
+      {
+        "item_id": 4,
+        "nota": 3,
+        "comentario": "Cumpre, mas esperava mais.",
+        "data": "2026-07-08"
+      },
+      {
+        "item_id": 10,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-07-27"
+      },
+      {
+        "item_id": 14,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2026-07-28"
+      },
+      {
+        "item_id": 24,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-09-03"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Samuel Vieira",
+    "email": "samuel.vieira12@exemplo.pt",
+    "idade": 25,
+    "cidade": "Leiria",
+    "distrito": "Leiria",
+    "pais": "Portugal",
+    "data_registo": "2024-04-24",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 20,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2025-01-09"
+      },
+      {
+        "item_id": 21,
+        "nota": 1,
+        "comentario": "Muito dececionante.",
+        "data": "2025-06-23"
+      },
+      {
+        "item_id": 29,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2025-12-11"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Raquel Matos",
+    "email": "raquel.matos3@exemplo.pt",
+    "idade": 19,
+    "cidade": "Faro",
+    "distrito": "Faro",
+    "pais": "Portugal",
+    "data_registo": "2023-12-02",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 15,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2023-12-05"
+      },
+      {
+        "item_id": 2,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2023-12-11"
+      },
+      {
+        "item_id": 25,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2023-12-18"
+      },
+      {
+        "item_id": 22,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2024-10-09"
+      },
+      {
+        "item_id": 8,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2025-04-09"
+      },
+      {
+        "item_id": 13,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2026-02-20"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Duarte Antunes",
+    "email": "duarte.antunes7@exemplo.pt",
+    "idade": 37,
+    "cidade": "Guimarães",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2023-10-04",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 23,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2023-10-23"
+      },
+      {
+        "item_id": 12,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-01-10"
+      },
+      {
+        "item_id": 7,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-08-07"
+      },
+      {
+        "item_id": 1,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2024-09-08"
+      },
+      {
+        "item_id": 29,
+        "nota": 2,
+        "comentario": "Abaixo do esperado.",
+        "data": "2026-04-12"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Lara Faria",
+    "email": "lara.faria58@exemplo.pt",
+    "idade": 48,
+    "cidade": "Coimbra",
+    "distrito": "Coimbra",
+    "pais": "Portugal",
+    "data_registo": "2023-01-10",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 15,
+        "nota": 1,
+        "comentario": "Fraco em todos os aspetos.",
+        "data": "2023-03-25"
+      },
+      {
+        "item_id": 7,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2023-07-16"
+      },
+      {
+        "item_id": 30,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2024-01-03"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "nome": "Afonso Melo",
+    "email": "afonso.melo77@exemplo.pt",
+    "idade": 56,
+    "cidade": "Aveiro",
+    "distrito": "Aveiro",
+    "pais": "Portugal",
+    "data_registo": "2026-09-24",
+    "ativo": false,
+    "avaliacoes": [
+      {
+        "item_id": 14,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2026-09-27"
+      },
+      {
+        "item_id": 7,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2026-10-07"
+      },
+      {
+        "item_id": 2,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2026-10-28"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "Vera Azevedo",
+    "email": "vera.azevedo96@exemplo.pt",
+    "idade": 44,
+    "cidade": "Faro",
+    "distrito": "Faro",
+    "pais": "Portugal",
+    "data_registo": "2026-01-22",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 9,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-03-09"
+      },
+      {
+        "item_id": 13,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-06-04"
+      },
+      {
+        "item_id": 14,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-06-19"
+      },
+      {
+        "item_id": 29,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2026-07-09"
+      },
+      {
+        "item_id": 27,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2026-09-11"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "Cristiano Borges",
+    "email": "cristiano.borges94@exemplo.pt",
+    "idade": 30,
+    "cidade": "Braga",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2024-10-01",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 15,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2024-10-04"
+      },
+      {
+        "item_id": 2,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-10-24"
+      },
+      {
+        "item_id": 17,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2025-12-01"
+      },
+      {
+        "item_id": 13,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2026-02-18"
+      },
+      {
+        "item_id": 1,
+        "nota": 4,
+        "comentario": "Boa relação qualidade/preço.",
+        "data": "2026-03-23"
+      },
+      {
+        "item_id": 21,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-05-05"
+      },
+      {
+        "item_id": 28,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2026-06-24"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "Matilde Campos",
+    "email": "matilde.campos10@exemplo.pt",
+    "idade": 59,
+    "cidade": "Leiria",
+    "distrito": "Leiria",
+    "pais": "Portugal",
+    "data_registo": "2024-08-13",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 20,
+        "nota": 5,
+        "comentario": "Superou as expectativas.",
+        "data": "2024-08-13"
+      },
+      {
+        "item_id": 2,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2024-08-18"
+      },
+      {
+        "item_id": 21,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2024-12-28"
+      },
+      {
+        "item_id": 28,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2025-02-02"
+      },
+      {
+        "item_id": 10,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2025-06-02"
+      },
+      {
+        "item_id": 6,
+        "nota": 2,
+        "comentario": "Abaixo do esperado.",
+        "data": "2026-06-13"
+      },
+      {
+        "item_id": 7,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-08-03"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "Gustavo Lima",
+    "email": "gustavo.lima30@exemplo.pt",
+    "idade": 41,
+    "cidade": "Guimarães",
+    "distrito": "Braga",
+    "pais": "Portugal",
+    "data_registo": "2025-04-08",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 3,
+        "nota": 1,
+        "comentario": "Não recomendo.",
+        "data": "2025-04-08"
+      },
+      {
+        "item_id": 6,
+        "nota": 2,
+        "comentario": "Não correspondeu à descrição.",
+        "data": "2025-04-12"
+      },
+      {
+        "item_id": 26,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2025-05-04"
+      },
+      {
+        "item_id": 3,
+        "nota": 3,
+        "comentario": "Nem bom nem mau.",
+        "data": "2025-10-21"
+      },
+      {
+        "item_id": 3,
+        "nota": 4,
+        "comentario": "Recomendo.",
+        "data": "2026-01-20"
+      },
+      {
+        "item_id": 1,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2026-05-07"
+      },
+      {
+        "item_id": 5,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2026-10-21"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "Núria Esteves",
+    "email": "nuria.esteves33@exemplo.pt",
+    "idade": 26,
+    "cidade": "Ponta Delgada",
+    "distrito": "Açores",
+    "pais": "Portugal",
+    "data_registo": "2023-12-05",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 13,
+        "nota": 1,
+        "comentario": "Muito dececionante.",
+        "data": "2023-12-10"
+      },
+      {
+        "item_id": 27,
+        "nota": 4,
+        "comentario": "Gostei bastante.",
+        "data": "2025-05-22"
+      },
+      {
+        "item_id": 7,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-04-16"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "Eduardo Sá",
+    "email": "eduardo.sa32@exemplo.pt",
+    "idade": 47,
+    "cidade": "Setúbal",
+    "distrito": "Setúbal",
+    "pais": "Portugal",
+    "data_registo": "2025-02-21",
+    "ativo": true,
+    "avaliacoes": [
+      {
+        "item_id": 14,
+        "nota": 3,
+        "comentario": "Agradável, mas esquecível.",
+        "data": "2025-04-07"
+      },
+      {
+        "item_id": 12,
+        "nota": 5,
+        "comentario": "Excelente, recomendo vivamente.",
+        "data": "2025-10-14"
+      },
+      {
+        "item_id": 13,
+        "nota": 1,
+        "comentario": "Fraco em todos os aspetos.",
+        "data": "2026-02-08"
+      },
+      {
+        "item_id": 20,
+        "nota": 5,
+        "comentario": "Qualidade top, voltaria a escolher.",
+        "data": "2026-05-09"
+      },
+      {
+        "item_id": 13,
+        "nota": 5,
+        "comentario": "Um dos melhores que já vi.",
+        "data": "2026-06-01"
+      },
+      {
+        "item_id": 13,
+        "nota": 4,
+        "comentario": "Muito bom, com pequenos detalhes a melhorar.",
+        "data": "2026-08-04"
+      },
+      {
+        "item_id": 10,
+        "nota": 3,
+        "comentario": "Razoável, nada de especial.",
+        "data": "2026-10-10"
+      }
+    ]
+  }
+]

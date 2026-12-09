@@ -1,29 +1,30 @@
 const router = require("express").Router();
-// Cria um "router": um mini-conjunto de rotas, que depois se junta ao servidor.
 
 const discosController = require("../controllers/discosController");
-// Importa o controller com as funções.
+
+// ATENÇÃO À ORDEM: o Express usa a primeira rota que corresponder.
+// As rotas fixas (top, ratings, star, search...) têm de vir ANTES de /discos/:id,
+// senão "star" ou "search" seriam tratados como se fossem um id.
 
 router.route("/discos")
-// Define as rotas para o endereço /discos.
-
     .post((req, res) => discosController.create(req, res))
-    // POST /discos -> cria um disco.
-
     .get((req, res) => discosController.getAll(req, res));
-    // GET /discos -> lista todos os discos.
 
+// Rankings (enunciado: 11, 12, 13)
+router.get("/discos/top/:limit", (req, res) => discosController.top(req, res));
+router.get("/discos/ratings/:order", (req, res) => discosController.ratings(req, res));
+router.get("/discos/star", (req, res) => discosController.star(req, res));
+
+// Endpoints específicos do dataset
+router.get("/discos/search", (req, res) => discosController.search(req, res));
+router.get("/discos/stats/generos", (req, res) => discosController.statsGeneros(req, res));
+router.get("/discos/decada/:decada", (req, res) => discosController.decada(req, res));
+router.get("/discos/recomendados/:userId", (req, res) => discosController.recomendados(req, res));
+
+// /discos/:id  ->  um disco pelo _id   OU   /discos/2024 -> avaliados nesse ano (enunciado: 5 e 14)
 router.route("/discos/:id")
-// Rotas para /discos/ALGUMID. ":id" é uma variável que aparece em req.params.id.
-
-    .get((req, res) => discosController.get(req, res))
-    // GET /discos/:id -> obtém um disco.
-
+    .get((req, res) => discosController.getByIdOrYear(req, res))
     .put((req, res) => discosController.update(req, res))
-    // PUT /discos/:id -> atualiza um disco.
-
     .delete((req, res) => discosController.delete(req, res));
-    // DELETE /discos/:id -> apaga um disco.
 
 module.exports = router;
-// Exporta o router.

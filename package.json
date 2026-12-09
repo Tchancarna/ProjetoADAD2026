@@ -4,7 +4,9 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "dev": "nodemon app.js"
+    "dev": "nodemon app.js",
+    "import": "node scripts/import.js",
+    "test:api": "node scripts/test-api.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
