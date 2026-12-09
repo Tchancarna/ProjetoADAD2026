@@ -1,10 +1,72 @@
 @baseUrl = http://localhost:3000/api
 
+# =====================================================================
+#  TESTES MANUAIS DA API  (extensão REST Client do VS Code)
+#
+#  Antes de começar:
+#    1) npm run import    (repõe os 30 discos e os 50 utilizadores)
+#    2) npm run dev       (deixa a correr)
+#
+#  Como usar:
+#    - Clica em "Send Request" por cima de cada pedido, DE CIMA PARA BAIXO.
+#    - Os pedidos com "# @name" guardam a resposta e os seguintes usam-na
+#      (os IDs são copiados automaticamente).
+#    - Faz as secções A, B, C, D e E pela ordem. A secção A tem de vir
+#      primeiro, porque os rankings só dão os valores indicados com os
+#      dados acabados de importar.
+#    - Se repetires tudo, corre "npm run import" outra vez antes.
+# =====================================================================
+
+
 ################################################################
-# A. DISCOS - CRUD
+# A. CONSULTAS E RANKINGS  (só leitura)
 ################################################################
 
-### A1. Criar um disco (esperado: 201)
+### A1. Listar discos, página 1 (esperado: 200 | total 30, 20 por página)
+GET {{baseUrl}}/discos?page=1&limit=20
+
+### A2. Listar discos, página 2 (esperado: 200 | 10 discos)
+GET {{baseUrl}}/discos?page=2
+
+### A3. Listar utilizadores (esperado: 200 | total 50, 3 páginas)
+GET {{baseUrl}}/users
+
+### A4. Top 5 por média de nota (esperado: 200 | 1.º, 2.º, 3.º = discos 10, 16, 30)
+GET {{baseUrl}}/discos/top/5
+
+### A5. Ordenados por nº de avaliações, decrescente (esperado: 200 | 1.º = disco 20, com 16)
+GET {{baseUrl}}/discos/ratings/desc
+
+### A6. Ordenados por nº de avaliações, crescente (esperado: 200)
+GET {{baseUrl}}/discos/ratings/asc
+
+### A7. Mais avaliações de 5 estrelas (esperado: 200 | 1.º = disco 10, com 6)
+GET {{baseUrl}}/discos/star
+
+### A8. Avaliados em 2026 (esperado: 200 | total 30, paginado)
+GET {{baseUrl}}/discos/2026
+
+### A9. Avaliados em 2024 (esperado: 200 | total 23)
+GET {{baseUrl}}/discos/2024
+
+### A10. Pesquisa: Rock em Vinil, até 40 euros (esperado: 200)
+GET {{baseUrl}}/discos/search?genero=Rock&formato=Vinil&preco_max=40
+
+### A11. Pesquisa por artista (esperado: 200 | total 2)
+GET {{baseUrl}}/discos/search?artista=daft
+
+### A12. Estatísticas por género (esperado: 200 | total 21 géneros)
+GET {{baseUrl}}/discos/stats/generos
+
+### A13. Discos dos anos 80 (esperado: 200 | total 5)
+GET {{baseUrl}}/discos/decada/1980
+
+
+################################################################
+# B. DISCOS: CRIAR, LER, ATUALIZAR
+################################################################
+
+### B1. Criar um disco (esperado: 201)
 # @name criarDisco
 POST {{baseUrl}}/discos
 Content-Type: application/json
@@ -20,7 +82,8 @@ Content-Type: application/json
   "preco_eur": 19.99
 }
 
-### A2. Criar vários discos de uma vez (esperado: 201)
+### B2. Criar vários discos de uma vez (esperado: 201 | total 2)
+# @name criarVarios
 POST {{baseUrl}}/discos
 Content-Type: application/json
 
@@ -29,17 +92,11 @@ Content-Type: application/json
   { "titulo": "Teste B", "artista": "Artista B", "formato": "Vinil", "genero": "Teste", "ano_lancamento": 2021, "numero_faixas": 9, "estado": "Novo", "preco_eur": 15 }
 ]
 
-### A3. Listar discos com paginação (esperado: 200)
-GET {{baseUrl}}/discos?page=1&limit=20
+### B3. Ler o disco criado, com average score (esperado: 200 | totalReviews 0)
+GET {{baseUrl}}/discos/{{criarDisco.response.body.$.response._id}}
 
-### A4. Listar a página 2 (esperado: 200)
-GET {{baseUrl}}/discos?page=2
-
-### A5. Obter um disco pelo _id, com average score (esperado: 200)
-GET {{baseUrl}}/discos/{{criarDisco.response.body.response._id}}
-
-### A6. Atualizar o disco (esperado: 200)
-PUT {{baseUrl}}/discos/{{criarDisco.response.body.response._id}}
+### B4. Atualizar o disco (esperado: 200 | preco_eur 24.5)
+PUT {{baseUrl}}/discos/{{criarDisco.response.body.$.response._id}}
 Content-Type: application/json
 
 {
@@ -49,17 +106,17 @@ Content-Type: application/json
 
 
 ################################################################
-# B. UTILIZADORES - CRUD + REVIEW
+# C. UTILIZADORES E REVIEWS
 ################################################################
 
-### B1. Criar utilizador (esperado: 201)
+### C1. Criar um utilizador (esperado: 201 | sem password na resposta)
 # @name criarUser
 POST {{baseUrl}}/users
 Content-Type: application/json
 
 {
   "nome": "Utilizador Teste",
-  "email": "teste@exemplo.pt",
+  "email": "teste{{$timestamp}}@exemplo.pt",
   "idade": 30,
   "cidade": "Setúbal",
   "distrito": "Setúbal",
@@ -67,28 +124,26 @@ Content-Type: application/json
   "password": "segredo123"
 }
 
-### B2. Criar vários utilizadores (esperado: 201)
+### C2. Criar vários utilizadores (esperado: 201 | total 2)
+# @name criarUsersVarios
 POST {{baseUrl}}/users
 Content-Type: application/json
 
 [
-  { "nome": "Teste A", "email": "teste.a@exemplo.pt" },
-  { "nome": "Teste B", "email": "teste.b@exemplo.pt" }
+  { "nome": "Teste A", "email": "a{{$timestamp}}@exemplo.pt" },
+  { "nome": "Teste B", "email": "b{{$timestamp}}@exemplo.pt" }
 ]
 
-### B3. Listar utilizadores com paginação (esperado: 200)
-GET {{baseUrl}}/users?page=1&limit=20
-
-### B4. Atualizar utilizador (esperado: 200)
-PUT {{baseUrl}}/users/{{criarUser.response.body.user._id}}
+### C3. Atualizar o utilizador (esperado: 200 | cidade Lisboa)
+PUT {{baseUrl}}/users/{{criarUser.response.body.$.user._id}}
 Content-Type: application/json
 
 {
   "cidade": "Lisboa"
 }
 
-### B5. Adicionar uma review ao disco criado (esperado: 201)
-POST {{baseUrl}}/users/{{criarUser.response.body.user._id}}/review/{{criarDisco.response.body.response._id}}
+### C4. Adicionar uma review ao disco criado (esperado: 201)
+POST {{baseUrl}}/users/{{criarUser.response.body.$.user._id}}/review/{{criarDisco.response.body.$.response._id}}
 Content-Type: application/json
 
 {
@@ -96,68 +151,27 @@ Content-Type: application/json
   "comentario": "Excelente disco!"
 }
 
-### B6. Obter o utilizador, com o top 3 avaliados (esperado: 200)
-GET {{baseUrl}}/users/{{criarUser.response.body.user._id}}
+### C5. O disco já tem average score (esperado: 200 | averageScore 5, totalReviews 1)
+GET {{baseUrl}}/discos/{{criarDisco.response.body.$.response._id}}
 
-### B7. Ver de novo o disco: já tem average score (esperado: 200)
-GET {{baseUrl}}/discos/{{criarDisco.response.body.response._id}}
+### C6. Utilizador com top 3 avaliados (esperado: 200 | top3Avaliados com 1 item)
+GET {{baseUrl}}/users/{{criarUser.response.body.$.user._id}}
 
-
-################################################################
-# C. RANKINGS (requisitos 11 a 14)
-################################################################
-
-### C1. Top 5 discos pela média das notas (esperado: 200)
-GET {{baseUrl}}/discos/top/5
-
-### C2. Ordenados por nº de avaliações, decrescente (esperado: 200)
-GET {{baseUrl}}/discos/ratings/desc
-
-### C3. Ordenados por nº de avaliações, crescente (esperado: 200)
-GET {{baseUrl}}/discos/ratings/asc
-
-### C4. Discos com mais avaliações de 5 estrelas (esperado: 200)
-GET {{baseUrl}}/discos/star
-
-### C5. Discos avaliados em 2026 (esperado: 200)
-GET {{baseUrl}}/discos/2026
-
-### C6. Discos avaliados em 2024 (esperado: 200)
-GET {{baseUrl}}/discos/2024
+### C7. Recomendações para o utilizador (esperado: 200)
+GET {{baseUrl}}/discos/recomendados/{{criarUser.response.body.$.user._id}}
 
 
 ################################################################
-# D. ENDPOINTS ESPECÍFICOS DO DATASET DE DISCOS
+# D. ERROS (bons para as capturas de ecrã)
 ################################################################
 
-### D1. Pesquisa com filtros (esperado: 200)
-GET {{baseUrl}}/discos/search?genero=Rock&formato=Vinil&preco_max=40
-
-### D2. Pesquisa por artista (esperado: 200)
-GET {{baseUrl}}/discos/search?artista=daft
-
-### D3. Estatísticas por género (esperado: 200)
-GET {{baseUrl}}/discos/stats/generos
-
-### D4. Discos dos anos 80 (esperado: 200)
-GET {{baseUrl}}/discos/decada/1980
-
-### D5. Recomendações para o utilizador criado em B1 (esperado: 200)
-# (este utilizador ainda não tem avaliações boas suficientes: veja também com um utilizador do import)
-GET {{baseUrl}}/discos/recomendados/{{criarUser.response.body.user._id}}
-
-
-################################################################
-# E. ERROS (para as capturas de ecrã)
-################################################################
-
-### E1. Disco inexistente (esperado: 404)
+### D1. Disco inexistente (esperado: 404)
 GET {{baseUrl}}/discos/000000000000000000000000
 
-### E2. ID inválido (esperado: 400)
+### D2. ID inválido (esperado: 400)
 GET {{baseUrl}}/discos/abc
 
-### E3. Criar disco sem campos obrigatórios (esperado: 400)
+### D3. Criar disco sem campos obrigatórios (esperado: 400)
 POST {{baseUrl}}/discos
 Content-Type: application/json
 
@@ -165,39 +179,54 @@ Content-Type: application/json
   "titulo": "Só o título"
 }
 
-### E4. Email duplicado (esperado: 409) - corre depois de B1
+### D4. Email duplicado (esperado: 409)
 POST {{baseUrl}}/users
 Content-Type: application/json
 
 {
   "nome": "Repetido",
-  "email": "teste@exemplo.pt"
+  "email": "{{criarUser.response.body.$.user.email}}"
 }
 
-### E5. Nota inválida na review (esperado: 400)
-POST {{baseUrl}}/users/{{criarUser.response.body.user._id}}/review/{{criarDisco.response.body.response._id}}
+### D5. Nota inválida na review (esperado: 400)
+POST {{baseUrl}}/users/{{criarUser.response.body.$.user._id}}/review/{{criarDisco.response.body.$.response._id}}
 Content-Type: application/json
 
 {
   "nota": 9
 }
 
-### E6. Parâmetro inválido (esperado: 400)
+### D6. Parâmetro order inválido (esperado: 400)
 GET {{baseUrl}}/discos/ratings/xyz
 
+### D7. Paginação inválida (esperado: 400)
+GET {{baseUrl}}/discos?limit=500
+
 
 ################################################################
-# F. REMOÇÃO
+# E. REMOÇÃO E LIMPEZA
 ################################################################
 
-### F1. Remover o disco (esperado: 200)
-DELETE {{baseUrl}}/discos/{{criarDisco.response.body.response._id}}
+### E1. Remover o disco (esperado: 200)
+DELETE {{baseUrl}}/discos/{{criarDisco.response.body.$.response._id}}
 
-### F2. Remover o mesmo disco outra vez (esperado: 404)
-DELETE {{baseUrl}}/discos/{{criarDisco.response.body.response._id}}
+### E2. Remover o mesmo disco outra vez (esperado: 404)
+DELETE {{baseUrl}}/discos/{{criarDisco.response.body.$.response._id}}
 
-### F3. Remover o utilizador (esperado: 200)
-DELETE {{baseUrl}}/users/{{criarUser.response.body.user._id}}
+### E3. Remover o utilizador (esperado: 200)
+DELETE {{baseUrl}}/users/{{criarUser.response.body.$.user._id}}
 
-### F4. Remover o mesmo utilizador outra vez (esperado: 404)
-DELETE {{baseUrl}}/users/{{criarUser.response.body.user._id}}
+### E4. Remover o mesmo utilizador outra vez (esperado: 404)
+DELETE {{baseUrl}}/users/{{criarUser.response.body.$.user._id}}
+
+### E5. Limpeza: disco de teste A (esperado: 200)
+DELETE {{baseUrl}}/discos/{{criarVarios.response.body.$.response[0]._id}}
+
+### E6. Limpeza: disco de teste B (esperado: 200)
+DELETE {{baseUrl}}/discos/{{criarVarios.response.body.$.response[1]._id}}
+
+### E7. Limpeza: utilizador de teste A (esperado: 200)
+DELETE {{baseUrl}}/users/{{criarUsersVarios.response.body.$.users[0]._id}}
+
+### E8. Limpeza: utilizador de teste B (esperado: 200)
+DELETE {{baseUrl}}/users/{{criarUsersVarios.response.body.$.users[1]._id}}
